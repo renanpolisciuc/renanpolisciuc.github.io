@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polisciuc Cloud Consulting · Development, SRE, cloud platforms and AI</title>
+<meta name="description" content="Technology consulting: we build solutions, take care of infrastructure and put AI to work, alongside your team or as the tech team your company doesn&#39;t have yet. Startups, companies without IT and engineering teams.">
+<meta name="author" content="Polisciuc Cloud Consulting">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#070b10">
+<link rel="canonical" href="https://polisciuc.com.br/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://polisciuc.com.br/">
+<link rel="alternate" hreflang="en" href="https://polisciuc.com.br/en/">
+<link rel="alternate" hreflang="x-default" href="https://polisciuc.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Polisciuc Cloud Consulting">
+<meta property="og:title" content="Polisciuc Cloud Consulting · Development, SRE, cloud platforms and AI">
+<meta property="og:description" content="Technology consulting: we build solutions, take care of infrastructure and put AI to work, alongside your team or as the tech team your company doesn&#39;t have yet. Startups, companies without IT and engineering teams.">
+<meta property="og:url" content="https://polisciuc.com.br/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://polisciuc.com.br/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Practical notes from production · Polisciuc Cloud Consulting" href="articles/feed.xml">
+<link rel="preload" href="../assets/fonts/FiraSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/FiraSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=e732d143">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+    var q = location.search;
+    if (/[?&]noanim\b/.test(q)) document.documentElement.classList.add("noanim");
+    var m = q.match(/[?&]theme=(dark|light)/);
+    if (m) document.documentElement.setAttribute("data-theme", m[1]);
+    var sh = q.match(/[?&]shot=([\w-]+)/);
+    if (sh) document.documentElement.setAttribute("data-shot", sh[1]);
+  })();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"url": "https://polisciuc.com.br/en/", "@type": "ProfessionalService", "name": "Polisciuc Cloud Consulting", "legalName": "POLISCIUC CLOUD CONSULTING LTDA", "taxID": "48.170.722/0001-10", "description": "Technology consulting: we build solutions, take care of infrastructure and put AI to work, alongside your team or as the tech team your company doesn't have yet. Startups, companies without IT and engineering teams.", "areaServed": "Worldwide", "email": "contact@polisciuc.com.br", "founder": {"@type": "Person", "name": "Renan Polisciuc", "jobTitle": "Staff Site Reliability Engineer", "sameAs": ["https://www.linkedin.com/in/renan-d-30b904b3/", "https://github.com/renanpolisciuc"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidade Federal do Paraná"}, "worksFor": {"@type": "Organization", "name": "Polisciuc Cloud Consulting"}, "url": "https://polisciuc.com.br/en/author/renan-polisciuc/"}, "logo": "https://polisciuc.com.br/assets/logo.png", "image": "https://polisciuc.com.br/assets/logo.png", "knowsAbout": ["Multi-agent systems", "Agent orchestration", "AI agents", "MCP servers", "LLM tool calling", "Claude Code", "EKS", "Kubernetes", "Docker", "Istio", "AWS", "Azure", "GCP", "Oracle Cloud", "Terraform", "Crossplane", "Ansible", "ArgoCD", "FluxCD", "Argo Workflows", "OpenTelemetry", "Prometheus", "Grafana", "Loki", "Vector", "ClickHouse", "Datadog", "Splunk", "New Relic", "PagerDuty", "HashiCorp Vault", "Keycloak", "Pod Security Standards", "NetworkPolicies", "RBAC / IAM", "mTLS", "Python", "Go", "TypeScript / Node.js", "Java", "Angular", "REST APIs", "Bash"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "My company has no IT team. Can you help?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, that is one of our focus areas. We understand the problem in business terms, pick and set up the right tools, build what's needed and leave everything running, with ongoing support if it makes sense."}}, {"@type": "Question", "name": "Do you also build software, or only infrastructure?", "acceptedAnswer": {"@type": "Answer", "text": "We build software too. Internal systems, APIs, integrations, automations and AI applications, ready to run in production."}}, {"@type": "Question", "name": "What is an autonomous AI agent team?", "acceptedAnswer": {"@type": "Answer", "text": "A group of AI agents that work together without someone driving every step: an orchestrator agent plans and assigns tasks, specialist agents execute and review, and a person only approves what is critical. All with limited permissions and a record of every action."}}, {"@type": "Question", "name": "Do you work with companies outside Brazil?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We work remotely, in English or Portuguese, and we have experience with companies in the US and Europe."}}, {"@type": "Question", "name": "How do we get started?", "acceptedAnswer": {"@type": "Answer", "text": "With a free 30-minute call to understand your context. If it's a fit, we propose an assessment or a project with clear scope and outcomes."}}, {"@type": "Question", "name": "Do you replace my team?", "acceptedAnswer": {"@type": "Answer", "text": "No. We work alongside it and transfer the knowledge. The goal is a more autonomous team, not a dependent one."}}, {"@type": "Question", "name": "Which clouds and tools do you work with?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly AWS and Kubernetes (EKS), with experience on Azure, GCP and Oracle Cloud. The full stack is listed above."}}]}]}</script>
+</head>
+<body class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Polisciuc Cloud Consulting">
+      <span class="brand-mark">PC</span>
+      <span class="brand-name">Polisciuc Cloud Consulting</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#cases">Results</a>
+      <a href="#process">How we work</a>
+      <a href="articles/">Articles</a>
+      <a href="checklist/">Checklist</a>
+      <a href="#about">About</a>
+      <a class="nav-cta-mobile btn btn-primary" href="#contact">Let&#39;s talk</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="../" hreflang="pt-BR" >PT</a>
+        <a href="../en/" hreflang="en" aria-current="true" class="active">EN</a>
+      </div>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+        <svg class="icon i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm nav-cta" href="#contact">Let&#39;s talk</a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg class="icon i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div></div>
+  <div class="container hero-inner">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="dot"></span>Development · SRE · Cloud platforms · AI</p>
+      <h1>Technology and AI that <b>work in production</b>.</h1>
+      <p class="lead">Polisciuc Cloud Consulting builds solutions, takes care of infrastructure and puts AI to work, alongside your tech team or <b>as the tech team</b> your company doesn't have yet.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg" href="#contact">Book a free call <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost btn-lg" href="#services">See services</a>
+      </div>
+      <ul class="badges"><li>Development</li><li>Autonomous agents &amp; MCP</li><li>Kubernetes / EKS</li><li>Cloud cost</li><li>Security</li>
+      </ul>
+    </div>
+    <div class="hero-visual reveal" style="--d:.15s">
+      <div class="terminal" aria-label="ops-agent · incident investigation">
+        <div class="term-bar"><span></span><span></span><span></span><p>ops-agent · incident investigation</p></div>
+        <div class="term-body">
+          <p class="t-line t-cmd" style="--i:0"><span class="t-prompt">$</span> <span class="t-text">ops-agent investigate &#34;checkout p99 latency is up&#34;</span></p>
+          <p class="t-line t-step" style="--i:1"><span class="t-bullet">●</span> <span class="t-text">mcp:observability  → queries service metrics and traces</span></p>
+          <p class="t-line t-step" style="--i:2"><span class="t-bullet">●</span> <span class="t-text">mcp:kubernetes     → inspects pods, events and limits</span></p>
+          <p class="t-line t-step" style="--i:3"><span class="t-bullet">●</span> <span class="t-text">mcp:deploys        → compares with recent rollouts</span></p>
+          <p class="t-line t-ok" style="--i:4"><span class="t-check">✓</span> <span class="t-text">likely cause: a recent rollout lowered CPU limits</span></p>
+          <p class="t-line t-ok" style="--i:5"><span class="t-check">✓</span> <span class="t-text">suggested fix: rollback + tune requests/limits</span></p>
+          <p class="t-line t-dim" style="--i:6"><span class="t-dim">#</span> <span class="t-text">time to diagnosis: minutes, not hours</span></p>
+          <p class="t-line t-cursor" style="--i:7"><span class="t-prompt">$</span> <span class="cursor"></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" aria-label="Proven experience">
+  <div class="container">
+    <h2 class="sr-only">Proven experience</h2>
+    <div class="stats-grid">
+      <div class="stat reveal" style="--d:0.0s">
+        <p class="stat-value"><span class="stat-fix"></span><span class="" data-to="PT · EN">PT · EN</span><span class="stat-fix"></span></p>
+        <p class="stat-label">remote service for companies in Brazil and abroad</p>
+      </div>
+      <div class="stat reveal" style="--d:0.06s">
+        <p class="stat-value"><span class="stat-fix"></span><span class="" data-to="Thousands">Thousands</span><span class="stat-fix"></span></p>
+        <p class="stat-label">of people using an AI platform on production EKS clusters</p>
+      </div>
+      <div class="stat reveal" style="--d:0.12s">
+        <p class="stat-value"><span class="stat-fix">~</span><span class="count" data-to="70">70</span><span class="stat-fix">%</span></p>
+        <p class="stat-label">cloud cost reduction through platform modernization</p>
+      </div>
+      <div class="stat reveal" style="--d:0.18s">
+        <p class="stat-value"><span class="stat-fix">+</span><span class="count" data-to="50">50</span><span class="stat-fix">%</span></p>
+        <p class="stat-label">platform performance through instrumentation and bottleneck analysis</p>
+      </div>
+      <div class="stat reveal" style="--d:0.24s">
+        <p class="stat-value"><span class="stat-fix"></span><span class="count" data-to="50">50</span><span class="stat-fix">+</span></p>
+        <p class="stat-label">engineers with DevOps work automated by AI agents</p>
+      </div>
+      <div class="stat reveal" style="--d:0.3s">
+        <p class="stat-value"><span class="stat-fix"></span><span class="" data-to="Hundreds">Hundreds</span><span class="stat-fix"></span></p>
+        <p class="stat-label">of applications with automated alerts and dashboards</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCES -->
+<section class="section audiences" id="audiences">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Who it&#39;s for</p>
+      <h2>Who we work with</h2>
+      <p class="section-sub">From a startup&#39;s first system to an enterprise platform: the problem changes, the care for production stays the same.</p>
+    </div>
+    <div class="cards-3">
+      <a class="card audience reveal" href="services/solution-development/" style="--d:0.0s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2"/><path d="M9 15 6 12c1-3.5 3.5-8 11.5-9.5C17 10.5 12.5 13 9 15z"/><path d="M9 15l0 4 3-2M6 12H2l2-3"/><circle cx="14.5" cy="7.5" r="1.4"/></svg></div>
+        <h3>Startups</h3>
+        <p>No IT team, or a small one: we turn the idea into a working product, set up the cloud the right way from the start and keep costs under control as you grow.</p>
+        <span class="more">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+      <a class="card audience reveal" href="services/technology-for-companies-without-it/" style="--d:0.07s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="11" height="18" rx="1.5"/><path d="M15 9h4.5a.5.5 0 0 1 .5.5V21H15"/><path d="M8 7h3M8 11h3M8 15h3M10 21v-3"/></svg></div>
+        <h3>Non-tech companies</h3>
+        <p>We solve the business's technology problems: process automation, internal systems, integrations, applied AI and security, explained without jargon.</p>
+        <span class="more">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+      <a class="card audience reveal" href="services/ai-for-operations/" style="--d:0.14s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.8.2 5 2.6 5 5.8"/></svg></div>
+        <h3>Engineering teams</h3>
+        <p>We reinforce existing teams in SRE, platform, cloud cost and AI for operations, working alongside them and transferring the knowledge.</p>
+        <span class="more">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section-alt" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Services</p>
+      <h2>Where we make a difference</h2>
+      <p class="section-sub">From code to operations: we build, ship to production and leave everything running, measured and documented.</p>
+    </div>
+    <div class="services-grid">
+      <article class="card service reveal featured" style="--d:0.0s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m13.5 4-3 16"/></svg></div>
+        <h3>Solution development</h3>
+        <p>Internal systems, APIs, integrations, automations and AI applications, built with production in mind: secure, observable and cost-aware.</p>
+        <p class="proof"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>From discovery to production, with security and observability from day one.</span></p>
+        <a class="more" href="services/solution-development/">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </article>
+      <article class="card service reveal featured" style="--d:0.07s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div>
+        <h3>Technology for companies without IT</h3>
+        <p>For startups and non-tech companies: we solve the problem, pick the right tools and leave everything running, without you having to build a team.</p>
+        <p class="proof"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>From code to infrastructure, from security to operations.</span></p>
+        <a class="more" href="services/technology-for-companies-without-it/">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </article>
+      <article class="card service reveal featured" style="--d:0.14s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.4"/><circle cx="5" cy="18" r="2.4"/><circle cx="19" cy="18" r="2.4"/><circle cx="12" cy="13" r="1.6"/><path d="M12 7.4v4M10.7 14 6.8 16.4M13.3 14l3.9 2.4M7.4 18h9.2"/></svg></div>
+        <h3>Autonomous AI agent teams</h3>
+        <p>Multi-agent systems that work on their own: an orchestrator agent splits the work among specialist agents that execute, review and deliver, with a human in the loop for what is critical.</p>
+        <p class="proof"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Autonomous agent teams with orchestration, MCP and a human in the loop.</span></p>
+        <a class="more" href="services/autonomous-agent-teams/">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </article>
+      <article class="card service reveal" style="--d:0.0s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="13" r="1.3"/><circle cx="15" cy="13" r="1.3"/><path d="M9.5 16.5h5"/><path d="M2 12v3M22 12v3"/></svg></div>
+        <h3>AI for Operations</h3>
+        <p>AI agents and MCP servers wired into your tools (observability, Kubernetes, CI/CD) to automate operational work and cut the time to detect and resolve incidents.</p>
+        <p class="proof"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>A suite of MCP servers covering every DevOps stage, used by 50+ engineers.</span></p>
+        <a class="more" href="services/ai-for-operations/">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </article>
+      <article class="card service reveal" style="--d:0.07s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 20 7.4v9.2L12 21.2 4 16.6V7.4z"/><path d="M12 12 20 7.4M12 12 4 7.4M12 12v9.2"/></svg></div>
+        <h3>AI platforms in production</h3>
+        <p>Kubernetes clusters for AI workloads, focused on reliability, stability and performance, with instrumentation to find and remove bottlenecks.</p>
+        <p class="proof"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Production EKS clusters serving thousands of users, with +50% performance.</span></p>
+        <a class="more" href="services/ai-platforms/">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </article>
+      <article class="card service reveal" style="--d:0.14s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6.5 6.5 4-4L21 16"/><path d="M15 16h6v-6"/></svg></div>
+        <h3>Cloud cost &amp; modernization</h3>
+        <p>Modernizing on-premises and legacy applications into containers, Kubernetes and GitOps, removing waste and simplifying operations.</p>
+        <p class="proof"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>~70% cloud cost reduction.</span></p>
+        <a class="more" href="services/cloud-cost-modernization/">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </article>
+      <article class="card service reveal" style="--d:0.0s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-8 4 16 3-8h6"/></svg></div>
+        <h3>SRE &amp; Observability</h3>
+        <p>SLIs and SLOs that make sense to the business, OpenTelemetry-based telemetry, actionable alerts and incident management.</p>
+        <p class="proof"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Automated alerts and dashboards for hundreds of applications.</span></p>
+        <a class="more" href="services/sre-observability/">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </article>
+      <article class="card service reveal" style="--d:0.07s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5z"/><path d="m2 13 10 5 10-5"/><path d="m2 17.5 10 5 10-5" opacity=".55"/></svg></div>
+        <h3>Platform Engineering &amp; DevOps</h3>
+        <p>Infrastructure as code, GitOps, CI/CD and internal tooling (CLIs, Kubernetes Operators) so your teams ship on their own.</p>
+        <p class="proof"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Terraform, Crossplane, ArgoCD and Operators in production.</span></p>
+        <a class="more" href="services/platform-engineering-devops/">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </article>
+      <article class="card service reveal" style="--d:0.14s">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+        <h3>Security &amp; hardening</h3>
+        <p>Minimal non-root images, Pod Security Standards, NetworkPolicies, least-privilege RBAC and IAM, secrets management and mTLS.</p>
+        <p class="proof"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>End-to-end protection: image, cluster, network, secrets and identity.</span></p>
+        <a class="more" href="services/security-hardening/">Learn more <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="section" id="cases">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Results</p>
+      <h2>Real cases</h2>
+      <p class="section-sub">Hands-on experience at large companies, with names anonymized. The numbers are real.</p>
+    </div>
+    <div class="cards-2">
+      <article class="card case reveal" style="--d:0.0s">
+        <div class="case-top">
+          <span class="tag">AI · Platform</span>
+          <span class="case-context">Global investment firm</span>
+        </div>
+        <h3>Enterprise AI platform</h3>
+        <dl class="case-rows">
+          <dt>Challenge</dt><dd>The company's largest ecosystem of AI tools, used by thousands of employees, needed stability, performance and cost under control.</dd>
+          <dt>What was done</dt><dd>Operated the production EKS clusters, instrumented the platform to find bottlenecks, modernized it, hardened security and built AI agents + MCP servers to automate DevOps work.</dd>
+          <dt>Outcome</dt><dd class="case-result"><b>+50%</b> performance, <b>~70%</b> cloud cost reduction and <b>50+ engineers</b> with automated operations.</dd>
+        </dl>
+        <ul class="chips"><li>+50% performance</li><li>~70% cost</li><li>50+ engineers</li></ul>
+      </article>
+      <article class="card case reveal" style="--d:0.08s">
+        <div class="case-top">
+          <span class="tag">Modernization</span>
+          <span class="case-context">Data team at a global investment firm</span>
+        </div>
+        <h3>From on-premises to the cloud</h3>
+        <dl class="case-rows">
+          <dt>Challenge</dt><dd>On-premises applications that were hard to operate, hard to evolve and had no visibility.</dd>
+          <dt>What was done</dt><dd>Containerized with Docker, migrated to EKS on AWS with GitOps (ArgoCD), added monitoring, observability and security hardening.</dd>
+          <dt>Outcome</dt><dd class="case-result">Applications and ML models with standardized deployments and <b>observable in production</b>.</dd>
+        </dl>
+        <ul class="chips"><li>Docker + EKS</li><li>GitOps</li><li>Observability</li></ul>
+      </article>
+      <article class="card case reveal" style="--d:0.0s">
+        <div class="case-top">
+          <span class="tag">SRE · Observability</span>
+          <span class="case-context">One of Brazil&#39;s largest beauty groups</span>
+        </div>
+        <h3>Observability at e-commerce scale</h3>
+        <dl class="case-rows">
+          <dt>Challenge</dt><dd>Creating alerts and dashboards by hand did not scale to hundreds of applications.</dd>
+          <dt>What was done</dt><dd>Automation to generate alerts and dashboards at scale, SLIs and SLOs with the teams, and building an SRE team.</dd>
+          <dt>Outcome</dt><dd class="case-result">Standardized observability for <b>hundreds of applications</b> and <b>hundreds of engineers</b>, with EKS clusters upgraded with zero downtime.</dd>
+        </dl>
+        <ul class="chips"><li>Hundreds of apps</li><li>SRE team</li><li>Zero downtime</li></ul>
+      </article>
+      <article class="card case reveal" style="--d:0.08s">
+        <div class="case-top">
+          <span class="tag">Consulting</span>
+          <span class="case-context">Clients in finance, logistics and manufacturing</span>
+        </div>
+        <h3>Multi-cloud platforms</h3>
+        <dl class="case-rows">
+          <dt>Challenge</dt><dd>Teams needing reliable, automated and secure cloud platforms.</dd>
+          <dt>What was done</dt><dd>Embedded with client teams: Kubernetes, IaC with Terraform and Ansible, GitOps with ArgoCD and FluxCD, observability and secrets management.</dd>
+          <dt>Outcome</dt><dd class="case-result">Solutions delivered on <b>AWS, GCP and Oracle Cloud</b>, with zero-downtime operations.</dd>
+        </dl>
+        <ul class="chips"><li>AWS · GCP · OCI</li><li>IaC</li><li>GitOps</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD MAGNET -->
+<section class="lead-band" aria-label="Is your platform ready for AI in production?">
+  <div class="container">
+    <div class="lead-panel reveal">
+      <div class="lead-copy">
+        <p class="kicker">Free checklist</p>
+        <h2>Is your platform ready for AI in production?</h2>
+        <p>Answer 20 questions in 3 minutes and find out where your biggest reliability, cost and security risks are.</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href="checklist/">Take the checklist <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Method</p>
+      <h2>How we work</h2>
+      <p class="section-sub">The same cycle for any problem, from a simple automation to an enterprise AI platform.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal" style="--d:0.0s">
+        <span class="step-n">01</span>
+        <h3>Discover</h3>
+        <p>We understand the real business problem and define success with you.</p>
+      </li>
+      <li class="step reveal" style="--d:0.07s">
+        <span class="step-n">02</span>
+        <h3>Prototype</h3>
+        <p>We build fast, on your data and systems, to validate the approach.</p>
+      </li>
+      <li class="step reveal" style="--d:0.14s">
+        <span class="step-n">03</span>
+        <h3>Prove</h3>
+        <p>We measure with numbers: latency, cost, availability and time to resolve.</p>
+      </li>
+      <li class="step reveal" style="--d:0.21000000000000002s">
+        <span class="step-n">04</span>
+        <h3>Harden</h3>
+        <p>Security, observability and resilience before scaling.</p>
+      </li>
+      <li class="step reveal" style="--d:0.28s">
+        <span class="step-n">05</span>
+        <h3>Ship</h3>
+        <p>Delivered with IaC, GitOps and SLOs, operable from day one.</p>
+      </li>
+      <li class="step reveal" style="--d:0.35000000000000003s">
+        <span class="step-n">06</span>
+        <h3>Enable</h3>
+        <p>We document, train and hand over: your team keeps going without depending on us.</p>
+      </li>
+    </ol>
+
+    <div class="section-head reveal engagements-head">
+      <p class="kicker">Engagements</p>
+      <h2>How we can work together</h2>
+      <p class="section-sub">Pick the format that fits where your company is today.</p>
+    </div>
+    <div class="cards-4">
+      <article class="card engagement reveal" style="--d:0.0s">
+        <h3>Assessment</h3>
+        <p>A short deep dive into your platform: reliability, cost, security and AI readiness. You get a report with prioritized risks and a roadmap.</p>
+        <p class="ideal"><span>Best for</span> knowing where to start.</p>
+      </article>
+      <article class="card engagement reveal" style="--d:0.07s">
+        <h3>Project</h3>
+        <p>Defined scope and outcome: a migration, a cost reduction, an observability pipeline, an AI agent in production.</p>
+        <p class="ideal"><span>Best for</span> solving a clear problem.</p>
+      </article>
+      <article class="card engagement reveal" style="--d:0.14s">
+        <h3>Embedded engineer</h3>
+        <p>A senior engineer inside your team, day to day, in a forward-deployed model: discover, build, ship to production and transfer the knowledge.</p>
+        <p class="ideal"><span>Best for</span> moving fast with continuity.</p>
+      </article>
+      <article class="card engagement reveal" style="--d:0.21000000000000002s">
+        <h3>Enablement</h3>
+        <p>Workshops and mentoring on SRE, Kubernetes, observability and AI for operations, using your real systems as the material.</p>
+        <p class="ideal"><span>Best for</span> leveling up the team.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STACK -->
+<section class="section section-alt" id="stack">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Stack</p>
+      <h2>Tools we run in production</h2>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-group reveal" style="--d:0.0s">
+        <h3>AI &amp; Agents</h3>
+        <ul class="chips"><li>Multi-agent systems</li><li>Agent orchestration</li><li>AI agents</li><li>MCP servers</li><li>LLM tool calling</li><li>Claude Code</li></ul>
+      </div>
+      <div class="stack-group reveal" style="--d:0.06s">
+        <h3>Kubernetes &amp; Cloud</h3>
+        <ul class="chips"><li>EKS</li><li>Kubernetes</li><li>Docker</li><li>Istio</li><li>AWS</li><li>Azure</li><li>GCP</li><li>Oracle Cloud</li></ul>
+      </div>
+      <div class="stack-group reveal" style="--d:0.12s">
+        <h3>IaC &amp; GitOps</h3>
+        <ul class="chips"><li>Terraform</li><li>Crossplane</li><li>Ansible</li><li>ArgoCD</li><li>FluxCD</li><li>Argo Workflows</li></ul>
+      </div>
+      <div class="stack-group reveal" style="--d:0.0s">
+        <h3>Observability</h3>
+        <ul class="chips"><li>OpenTelemetry</li><li>Prometheus</li><li>Grafana</li><li>Loki</li><li>Vector</li><li>ClickHouse</li><li>Datadog</li><li>Splunk</li><li>New Relic</li><li>PagerDuty</li></ul>
+      </div>
+      <div class="stack-group reveal" style="--d:0.06s">
+        <h3>Security</h3>
+        <ul class="chips"><li>HashiCorp Vault</li><li>Keycloak</li><li>Pod Security Standards</li><li>NetworkPolicies</li><li>RBAC / IAM</li><li>mTLS</li></ul>
+      </div>
+      <div class="stack-group reveal" style="--d:0.12s">
+        <h3>Development</h3>
+        <ul class="chips"><li>Python</li><li>Go</li><li>TypeScript / Node.js</li><li>Java</li><li>Angular</li><li>REST APIs</li><li>Bash</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container about">
+    <div class="about-card reveal">
+      <div class="about-mono" aria-hidden="true">PC</div>
+      <p class="about-name">Polisciuc Cloud Consulting</p>
+      <p class="about-role">Technology consultancy</p>
+      <h3 class="facts-title">The company</h3>
+      <dl class="facts">
+        <dt>Legal name</dt><dd>POLISCIUC CLOUD CONSULTING LTDA</dd>
+        <dt>CNPJ (Brazilian tax ID)</dt><dd>48.170.722/0001-10</dd>
+        <dt>Where</dt><dd>Brazil and abroad, fully remote</dd>
+        <dt>Languages</dt><dd>Portuguese and English</dd>
+        <dt>Expertise</dt><dd>Development, SRE, cloud, security and AI</dd>
+      </dl>
+    </div>
+    <div class="about-copy reveal" style="--d:.1s">
+      <p class="kicker">About</p>
+      <h2>A consultancy that builds and runs production</h2>
+      <p><b>Polisciuc Cloud Consulting</b> is a technology consultancy that builds solutions, takes care of cloud infrastructure and puts AI to work in production. We work remotely with companies in Brazil and abroad, in English or Portuguese.</p>
+      <p>Our foundation is hands-on experience with large-scale critical platforms in finance, e-commerce, logistics and manufacturing, at companies in the US, Europe and Brazil: AI platforms used by thousands of people, application modernization, observability and security.</p>
+      <p>We work from code to infrastructure: we understand the problem, build, ship to production with security and observability, and transfer the knowledge to your team. That applies to engineering teams and to companies that don't have a tech team yet.</p>
+      <div class="about-links">
+        <a class="btn btn-primary" href="#contact">Talk to us <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#services">See services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container faq-wrap">
+    <div class="section-head reveal">
+      <p class="kicker">FAQ</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal" style="--d:0.0s">
+        <summary>My company has no IT team. Can you help?<svg class="icon faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Yes, that is one of our focus areas. We understand the problem in business terms, pick and set up the right tools, build what's needed and leave everything running, with ongoing support if it makes sense.</p>
+      </details>
+      <details class="reveal" style="--d:0.05s">
+        <summary>Do you also build software, or only infrastructure?<svg class="icon faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>We build software too. Internal systems, APIs, integrations, automations and AI applications, ready to run in production.</p>
+      </details>
+      <details class="reveal" style="--d:0.1s">
+        <summary>What is an autonomous AI agent team?<svg class="icon faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>A group of AI agents that work together without someone driving every step: an orchestrator agent plans and assigns tasks, specialist agents execute and review, and a person only approves what is critical. All with limited permissions and a record of every action.</p>
+      </details>
+      <details class="reveal" style="--d:0.15000000000000002s">
+        <summary>Do you work with companies outside Brazil?<svg class="icon faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Yes. We work remotely, in English or Portuguese, and we have experience with companies in the US and Europe.</p>
+      </details>
+      <details class="reveal" style="--d:0.2s">
+        <summary>How do we get started?<svg class="icon faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>With a free 30-minute call to understand your context. If it's a fit, we propose an assessment or a project with clear scope and outcomes.</p>
+      </details>
+      <details class="reveal" style="--d:0.25s">
+        <summary>Do you replace my team?<svg class="icon faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>No. We work alongside it and transfer the knowledge. The goal is a more autonomous team, not a dependent one.</p>
+      </details>
+      <details class="reveal" style="--d:0.30000000000000004s">
+        <summary>Which clouds and tools do you work with?<svg class="icon faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Mostly AWS and Kubernetes (EKS), with experience on Azure, GCP and Oracle Cloud. The full stack is listed above.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACT (on every page) -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-panel reveal">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <p class="kicker">Contact</p>
+      <h2>Let&#39;s talk?</h2>
+      <p class="section-sub">Tell us about your challenge. In the first call, free and with no commitment, you'll already walk away with concrete next steps.</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary btn-lg" href="mailto:contact@polisciuc.com.br?subject=Contact%20from%20the%20website"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg> Send an email</a>
+        <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/renan-d-30b904b3/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M12 16v-3.3a2.2 2.2 0 0 1 4.4 0V16M12 10.5V16"/></svg> LinkedIn</a>
+      </div>
+      <p class="contact-email"><a href="mailto:contact@polisciuc.com.br?subject=Contact%20from%20the%20website">contact@polisciuc.com.br</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="brand" href="#top"><span class="brand-mark">PC</span><span class="brand-name">Polisciuc Cloud Consulting</span></a>
+      <p class="footer-tag">Development, reliability, cloud platforms and AI.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/renan-d-30b904b3/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M12 16v-3.3a2.2 2.2 0 0 1 4.4 0V16M12 10.5V16"/></svg></a>
+      <a href="https://github.com/renanpolisciuc" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+      <a href="mailto:contact@polisciuc.com.br?subject=Contact%20from%20the%20website" aria-label="E-mail"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></a>
+      <a href="#top" class="to-top" aria-label="Back to top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></a>
+    </div>
+  </div>
+  <nav class="container footer-nav" aria-label="Footer">
+    <a href="services/solution-development/">Solution development</a>
+    <a href="services/technology-for-companies-without-it/">Technology for companies without an IT team</a>
+    <a href="services/autonomous-agent-teams/">Autonomous AI agent teams</a>
+    <a href="services/ai-for-operations/">AI for Operations</a>
+    <a href="services/ai-platforms/">AI platforms in production</a>
+    <a href="services/cloud-cost-modernization/">Cloud cost &amp; modernization</a>
+    <a href="services/sre-observability/">SRE &amp; Observability</a>
+    <a href="services/platform-engineering-devops/">Platform Engineering &amp; DevOps</a>
+    <a href="services/security-hardening/">Security &amp; hardening</a>
+    <a href="checklist/">Checklist</a>
+    <a href="resume/">Founder&#39;s résumé</a>
+    <a href="articles/">Articles</a>
+  </nav>
+  <div class="container footer-bottom">
+    <p>© 2026 POLISCIUC CLOUD CONSULTING LTDA · CNPJ 48.170.722/0001-10. All rights reserved.</p>
+    <div class="lang-switch small">
+      <a href="../" hreflang="pt-BR" >PT</a>
+      <a href="../en/" hreflang="en" aria-current="true" class="active">EN</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/main.js?v=e732d143" defer></script>
+
+</body>
+</html>

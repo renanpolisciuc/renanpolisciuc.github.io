@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 692" font-family="Fira Sans, Segoe UI, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fd0dc"/><stop offset="1" stop-color="#5f8dff"/></linearGradient></defs>
+<rect width="760" height="692" rx="22" fill="#0b121a"/>
+<text x="40" y="58" font-size="28" font-weight="600" fill="#e9eff6">Fluxo de Automação Segura</text>
+<rect x="40" y="96" width="680" height="84" rx="16" fill="#121d28" stroke="#27384a"/>
+<circle cx="86" cy="138.0" r="22" fill="url(#g)"/>
+<text x="86" y="146.0" font-size="22" font-weight="600" fill="#04141a" text-anchor="middle">1</text>
+<text x="128" y="147.0" font-size="25" fill="#dbe6f0">Definir objetivo e ferramentas</text>
+<path d="M86 186 v22" stroke="#2fd0dc" stroke-width="3" stroke-linecap="round"/><path d="M78 200 l8 8 8-8" fill="none" stroke="#2fd0dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="214" width="680" height="84" rx="16" fill="#121d28" stroke="#27384a"/>
+<circle cx="86" cy="256.0" r="22" fill="url(#g)"/>
+<text x="86" y="264.0" font-size="22" font-weight="600" fill="#04141a" text-anchor="middle">2</text>
+<text x="128" y="265.0" font-size="25" fill="#dbe6f0">Planejar passos via modelo</text>
+<path d="M86 304 v22" stroke="#2fd0dc" stroke-width="3" stroke-linecap="round"/><path d="M78 318 l8 8 8-8" fill="none" stroke="#2fd0dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="332" width="680" height="84" rx="16" fill="#121d28" stroke="#27384a"/>
+<circle cx="86" cy="374.0" r="22" fill="url(#g)"/>
+<text x="86" y="382.0" font-size="22" font-weight="600" fill="#04141a" text-anchor="middle">3</text>
+<text x="128" y="383.0" font-size="25" fill="#dbe6f0">Executar com registro de estado</text>
+<path d="M86 422 v22" stroke="#2fd0dc" stroke-width="3" stroke-linecap="round"/><path d="M78 436 l8 8 8-8" fill="none" stroke="#2fd0dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="450" width="680" height="84" rx="16" fill="#121d28" stroke="#27384a"/>
+<circle cx="86" cy="492.0" r="22" fill="url(#g)"/>
+<text x="86" y="500.0" font-size="22" font-weight="600" fill="#04141a" text-anchor="middle">4</text>
+<text x="128" y="501.0" font-size="25" fill="#dbe6f0">Validar resultado via dados</text>
+<path d="M86 540 v22" stroke="#2fd0dc" stroke-width="3" stroke-linecap="round"/><path d="M78 554 l8 8 8-8" fill="none" stroke="#2fd0dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="568" width="680" height="84" rx="16" fill="#121d28" stroke="#27384a"/>
+<circle cx="86" cy="610.0" r="22" fill="url(#g)"/>
+<text x="86" y="618.0" font-size="22" font-weight="600" fill="#04141a" text-anchor="middle">5</text>
+<text x="128" y="619.0" font-size="25" fill="#dbe6f0">Solicitar aprovação se crítico</text>
+</svg>

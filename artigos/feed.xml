@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Notas práticas de produção · Polisciuc Cloud Consulting</title>
+  <link>https://polisciuc.com.br/artigos/</link>
+  <description>SRE, plataformas e IA para operações, a partir do que funciona no dia a dia.</description>
+  <language>pt-BR</language>
+  <item>
+    <title>Do Chatbot ao Agente: Como a IA Autônoma Executa Processos Reais</title>
+    <link>https://polisciuc.com.br/artigos/do-chatbot-ao-agente-como-a-ia-autonoma-executa-processos-reais/</link>
+    <guid isPermaLink="true">https://polisciuc.com.br/artigos/do-chatbot-ao-agente-como-a-ia-autonoma-executa-processos-reais/</guid>
+    <pubDate>Sat, 28 Nov 2026 09:00:00 -0300</pubDate>
+    <description>Descubra como sistemas multiagentes evoluem a IA de simples conversação para a execução de tarefas complexas de longo prazo, reduzindo custos e ganhando escala.</description>
+  </item>
+  <item>
+    <title>Agentes de IA: Como automatizar processos complexos sem erros</title>
+    <link>https://polisciuc.com.br/artigos/agentes-de-ia-como-automatizar-processos-complexos-sem-erros/</link>
+    <guid isPermaLink="true">https://polisciuc.com.br/artigos/agentes-de-ia-como-automatizar-processos-complexos-sem-erros/</guid>
+    <pubDate>Sat, 28 Nov 2026 09:00:00 -0300</pubDate>
+    <description>Descubra como sistemas multiagentes de longo horizonte e execução durável garantem automação segura e escalável para processos complexos de negócio.</description>
+  </item>
+</channel></rss>

@@ -1,0 +1,33 @@
+# Polisciuc Cloud Consulting
+
+> Technology consulting: we build solutions, take care of infrastructure and put AI to work, alongside your team or as the tech team your company doesn't have yet. Startups, companies without IT and engineering teams.
+
+POLISCIUC CLOUD CONSULTING LTDA (CNPJ 48.170.722/0001-10), a Brazilian technology consultancy. Remote, in English or Portuguese. Contact: contact@polisciuc.com.br.
+
+## Services
+
+- [Solution development](https://polisciuc.com.br/en/services/solution-development/): We don't just run operations: we build the solutions. Internal systems, APIs, integrations, automations and AI applications, made to run in production. (Português: https://polisciuc.com.br/servicos/desenvolvimento-de-solucoes/)
+- [Technology for companies without an IT team](https://polisciuc.com.br/en/services/technology-for-companies-without-it/): For startups and non-tech companies: we're the technical partner that solves the problem, picks the right tools and leaves everything running, without you having to build a team. (Português: https://polisciuc.com.br/servicos/tecnologia-para-empresas-sem-ti/)
+- [Autonomous AI agent teams](https://polisciuc.com.br/en/services/autonomous-agent-teams/): Multi-agent systems that work on their own: an orchestrator agent plans and distributes the work among specialist agents that research, execute, review and deliver, with a person approving only what is critical. (Português: https://polisciuc.com.br/servicos/times-de-agentes-autonomos/)
+- [AI for Operations](https://polisciuc.com.br/en/services/ai-for-operations/): AI agents and MCP servers wired into the tools your team already uses, to automate operational work and shorten the time from alert to fix. (Português: https://polisciuc.com.br/servicos/ia-para-operacoes/)
+- [AI platforms in production](https://polisciuc.com.br/en/services/ai-platforms/): Kubernetes clusters powering AI tools used by thousands of people, with stability, performance and cost under control. (Português: https://polisciuc.com.br/servicos/plataformas-de-ia/)
+- [Cloud cost & modernization](https://polisciuc.com.br/en/services/cloud-cost-modernization/): We modernize applications and platforms into containers, Kubernetes and GitOps, cutting waste and simplifying operations. (Português: https://polisciuc.com.br/servicos/custo-e-modernizacao-cloud/)
+- [SRE & Observability](https://polisciuc.com.br/en/services/sre-observability/): SLOs that make sense to the business, real telemetry, and alerts that only wake someone up when they really need to. (Português: https://polisciuc.com.br/servicos/sre-e-observabilidade/)
+- [Platform Engineering & DevOps](https://polisciuc.com.br/en/services/platform-engineering-devops/): An internal platform that lets teams ship on their own: infrastructure as code, GitOps, CI/CD and purpose-built tooling. (Português: https://polisciuc.com.br/servicos/platform-engineering-devops/)
+- [Security & hardening](https://polisciuc.com.br/en/services/security-hardening/): Hardened containers and Kubernetes clusters, with least privilege end to end and secrets kept out of the code. (Português: https://polisciuc.com.br/servicos/seguranca-e-hardening/)
+
+## Articles
+
+- [Do Chatbot ao Agente: Como a IA Autônoma Executa Processos Reais](https://polisciuc.com.br/artigos/do-chatbot-ao-agente-como-a-ia-autonoma-executa-processos-reais/): Descubra como sistemas multiagentes evoluem a IA de simples conversação para a execução de tarefas complexas de longo prazo, reduzindo custos e ganhando escala.
+- [Agentes de IA: Como automatizar processos complexos sem erros](https://polisciuc.com.br/artigos/agentes-de-ia-como-automatizar-processos-complexos-sem-erros/): Descubra como sistemas multiagentes de longo horizonte e execução durável garantem automação segura e escalável para processos complexos de negócio.
+- [From Chatbot to Agent: How Autonomous AI Executes Real Processes](https://polisciuc.com.br/en/articles/from-chatbot-to-agent-how-autonomous-ai-executes-real-processes/): Discover how multi-agent systems evolve AI from simple conversation to executing complex, long-term tasks, reducing costs and gaining scale.
+- [AI Agents: Automating Complex Processes Without Errors](https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/): Discover how long-horizon multi-agent systems and durable execution ensure secure, scalable automation for complex business processes.
+
+## Pages
+
+- [Renan Polisciuc · Fundador e autor · Polisciuc Cloud Consulting](https://polisciuc.com.br/autor/renan-polisciuc/)
+- [Polisciuc Cloud Consulting · Desenvolvimento, SRE, plataformas cloud e IA](https://polisciuc.com.br/)
+- [Checklist: sua plataforma está pronta para IA em produção? · Polisciuc Cloud Consulting](https://polisciuc.com.br/checklist/)
+- [Renan Polisciuc · Founder and author · Polisciuc Cloud Consulting](https://polisciuc.com.br/en/author/renan-polisciuc/)
+- [Polisciuc Cloud Consulting · Development, SRE, cloud platforms and AI](https://polisciuc.com.br/en/)
+- [Checklist: is your platform ready for AI in production? · Polisciuc Cloud Consulting](https://polisciuc.com.br/en/checklist/)

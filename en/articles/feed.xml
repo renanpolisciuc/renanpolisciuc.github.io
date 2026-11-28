@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Practical notes from production · Polisciuc Cloud Consulting</title>
+  <link>https://polisciuc.com.br/en/articles/</link>
+  <description>SRE, platforms and AI for operations, from what works day to day.</description>
+  <language>en</language>
+  <item>
+    <title>From Chatbot to Agent: How Autonomous AI Executes Real Processes</title>
+    <link>https://polisciuc.com.br/en/articles/from-chatbot-to-agent-how-autonomous-ai-executes-real-processes/</link>
+    <guid isPermaLink="true">https://polisciuc.com.br/en/articles/from-chatbot-to-agent-how-autonomous-ai-executes-real-processes/</guid>
+    <pubDate>Sat, 28 Nov 2026 09:00:00 -0300</pubDate>
+    <description>Discover how multi-agent systems evolve AI from simple conversation to executing complex, long-term tasks, reducing costs and gaining scale.</description>
+  </item>
+  <item>
+    <title>AI Agents: Automating Complex Processes Without Errors</title>
+    <link>https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/</link>
+    <guid isPermaLink="true">https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/</guid>
+    <pubDate>Sat, 28 Nov 2026 09:00:00 -0300</pubDate>
+    <description>Discover how long-horizon multi-agent systems and durable execution ensure secure, scalable automation for complex business processes.</description>
+  </item>
+</channel></rss>

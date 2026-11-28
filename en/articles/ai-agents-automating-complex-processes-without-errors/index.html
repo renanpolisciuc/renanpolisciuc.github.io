@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Agents: Automating Complex Processes Without Errors · Polisciuc Cloud Consulting</title>
+<meta name="description" content="Discover how long-horizon multi-agent systems and durable execution ensure secure, scalable automation for complex business processes.">
+<meta name="author" content="Polisciuc Cloud Consulting">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#070b10">
+<link rel="canonical" href="https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/">
+<link rel="alternate" hreflang="pt-BR" href="https://polisciuc.com.br/artigos/agentes-de-ia-como-automatizar-processos-complexos-sem-erros/">
+<link rel="alternate" hreflang="en" href="https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/">
+<link rel="alternate" hreflang="x-default" href="https://polisciuc.com.br/artigos/agentes-de-ia-como-automatizar-processos-complexos-sem-erros/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Polisciuc Cloud Consulting">
+<meta property="og:title" content="AI Agents: Automating Complex Processes Without Errors · Polisciuc Cloud Consulting">
+<meta property="og:description" content="Discover how long-horizon multi-agent systems and durable execution ensure secure, scalable automation for complex business processes.">
+<meta property="og:url" content="https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://polisciuc.com.br/assets/articles/2026-11-28-agentes-de-ia-como-automatizar-processos-complex/cover-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Practical notes from production · Polisciuc Cloud Consulting" href="../../articles/feed.xml">
+<link rel="preload" href="../../../assets/fonts/FiraSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/FiraSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/style.css?v=e732d143">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+    var q = location.search;
+    if (/[?&]noanim\b/.test(q)) document.documentElement.classList.add("noanim");
+    var m = q.match(/[?&]theme=(dark|light)/);
+    if (m) document.documentElement.setAttribute("data-theme", m[1]);
+    var sh = q.match(/[?&]shot=([\w-]+)/);
+    if (sh) document.documentElement.setAttribute("data-shot", sh[1]);
+  })();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"url": "https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/", "@type": "BlogPosting", "headline": "AI Agents: Automating Complex Processes Without Errors", "description": "Discover how long-horizon multi-agent systems and durable execution ensure secure, scalable automation for complex business processes.", "datePublished": "2026-11-28", "inLanguage": "en", "author": {"@type": "Person", "name": "Renan Polisciuc", "jobTitle": "Staff Site Reliability Engineer", "sameAs": ["https://www.linkedin.com/in/renan-d-30b904b3/", "https://github.com/renanpolisciuc"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidade Federal do Paraná"}, "worksFor": {"@type": "Organization", "name": "Polisciuc Cloud Consulting"}, "url": "https://polisciuc.com.br/en/author/renan-polisciuc/"}, "publisher": {"@type": "Organization", "name": "Polisciuc Cloud Consulting", "legalName": "POLISCIUC CLOUD CONSULTING LTDA", "url": "https://polisciuc.com.br/", "logo": "https://polisciuc.com.br/assets/logo.png"}, "mainEntityOfPage": "https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/", "image": "https://polisciuc.com.br/assets/articles/2026-11-28-agentes-de-ia-como-automatizar-processos-complex/cover-en.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://polisciuc.com.br/en/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://polisciuc.com.br/en/articles/"}, {"@type": "ListItem", "position": 3, "name": "AI Agents: Automating Complex Processes Without Errors", "item": "https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the real difference between RPA and AI Agents?", "acceptedAnswer": {"@type": "Answer", "text": "The core difference lies in flexibility and the ability to handle the unexpected. RPA (Robotic Process Automation) executes tasks following fixed scripts and rigid rules; if the scenario changes even slightly, the robot fails. AI Agents, however, operate through an \"agentic loop,\" which consists of observing the current state, choosing a tool, and executing an action to achieve a defined objective. Why does this matter? While RPA is suited for predictable tasks, agents enable the automation of \"long-term\" processes that can last days or weeks and involve interactions with people or external systems. Practical example: Imagine an inventory replenishment process. An RPA would simply follow a purchasing script. An agent, however, can handle a supplier that changes prices mid-process or a manager who takes days to approve a quote, adjusting its plan to complete the objective. Business impact: It enables the automation of complex workflows that were previously unfeasible due to their unpredictable nature. Common mistake: Attempting to use RPA for processes that require judgment, resulting in automation that requires constant manual intervention whenever an exception occurs."}}, {"@type": "Question", "name": "How can I ensure AI doesn't make serious errors in financial processes?", "acceptedAnswer": {"@type": "Answer", "text": "To protect critical workflows, it is necessary to implement layers of control that guarantee the integrity of the outcome, regardless of the AI's complexity. 1. Durable execution: This is a model that records the result of every step in the process. If there is a network failure or a system error, the agent can resume exactly where it left off without needing to restart the entire workflow. 2. Human oversight: Critical decisions, such as payment approvals, must require mandatory human involvement to validate what the AI has proposed. 3. Black box testing: Instead of only testing whether the code is written correctly, these tests focus on the final result (input vs. output). They ensure the system delivers what the business expects, without being invalidated if the AI decides to change how the internal code was written. Business impact: Reduces the risk of financial losses and ensures operational continuity in the event of technical failures. Common mistake: Relying on tests that only verify if the code"}}]}]}</script>
+</head>
+<body class="page-article">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="../../" aria-label="Polisciuc Cloud Consulting">
+      <span class="brand-mark">PC</span>
+      <span class="brand-name">Polisciuc Cloud Consulting</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="../../#services">Services</a>
+      <a href="../../#cases">Results</a>
+      <a href="../../#process">How we work</a>
+      <a href="../../articles/" class="current">Articles</a>
+      <a href="../../checklist/">Checklist</a>
+      <a href="../../#about">About</a>
+      <a class="nav-cta-mobile btn btn-primary" href="#contact">Let&#39;s talk</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="../../../artigos/agentes-de-ia-como-automatizar-processos-complexos-sem-erros/" hreflang="pt-BR" >PT</a>
+        <a href="../../../en/articles/ai-agents-automating-complex-processes-without-errors/" hreflang="en" aria-current="true" class="active">EN</a>
+      </div>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+        <svg class="icon i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm nav-cta" href="#contact">Let&#39;s talk</a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg class="icon i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<article class="article">
+  <header class="page-hero article-hero">
+    <div class="hero-bg" aria-hidden="true"><div class="grid"></div><div class="glow g1"></div></div>
+    <div class="container page-hero-inner narrow">
+      <nav class="crumbs reveal" aria-label="Breadcrumb"><a href="../">All articles</a></nav>
+      <p class="article-meta reveal">By <a class="byline" href="../../author/renan-polisciuc/" rel="author">Renan Polisciuc</a> · 28 Nov 2026 · 17 min read</p>
+      <h1 class="reveal">AI Agents: Automating Complex Processes Without Errors</h1>
+      <p class="lead reveal">Discover how long-horizon multi-agent systems and durable execution ensure secure, scalable automation for complex business processes.</p>
+      <ul class="chips reveal"><li>AI agents</li><li>process automation</li><li>multi-agent systems</li><li>enterprise AI</li></ul>
+    </div>
+  </header>
+  <div class="container narrow article-cover reveal"><picture><source type="image/webp" srcset="../../../assets/articles/2026-11-28-agentes-de-ia-como-automatizar-processos-complex/cover-en.webp"><img src="../../../assets/articles/2026-11-28-agentes-de-ia-como-automatizar-processos-complex/cover-en.png" alt="AI Agents: Automating Complex Processes Without Errors" width="1200" height="630" fetchpriority="high"></picture></div>
+  <div class="container narrow prose reveal">
+    <p>Many companies lose productivity due to repetitive tasks and slow decision-making that require constant human intervention<sup class="cite"><a href="#ref-3">3</a></sup>. While traditional chatbots merely answer questions within conversational flows, AI agents perceive their environment and act autonomously to achieve objectives<sup class="cite"><a href="#ref-4">4</a></sup>. This enables the automation of processes that typically take days or weeks, such as an inventory replenishment cycle that depends on manager approvals and supplier responses<sup class="cite"><a href="#ref-1">1</a></sup>. This capability transforms the economics of complex tasks, making processes viable that were previously not cost-effective due to human supervision costs<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p>The opportunity is massive: the sector is expected to move US$ 7.6 billion in 2025, with an annual growth rate of nearly 50% through 2033<sup class="cite"><a href="#ref-4">4</a></sup>. By the end of 2026, it is projected that 40% of enterprise applications will incorporate specialized agents<sup class="cite"><a href="#ref-4">4</a></sup>. Ignoring this transition means yielding efficiency to competitors who are already using AI to orchestrate complex processes.</p>
+<p>However, delegating critical processes without oversight creates "automated chaos": the risk of AI scaling errors at industrial speed. To prevent this, it is necessary to combine long-horizon agents—capable of recovering from network failures or interrupted processes through "durable execution" (a pattern that saves the state of each step to resume work from where it left off)<sup class="cite"><a href="#ref-1">1</a></sup>—with a "tests as data" strategy<sup class="cite"><a href="#ref-2">2</a></sup>. A common mistake is relying on code tests that the AI itself can refactor and corrupt; the solution is to focus on input and output data that establish a clear contract between human and machine, ensuring that the AI follows the expected behavior rather than simply replicating the current code<sup class="cite"><a href="#ref-2">2</a></sup>.</p>
+<figure><img src="../../../assets/articles/2026-11-28-agentes-de-ia-como-automatizar-processos-complex/diagram-en.svg" alt="Secure Automation Workflow" loading="lazy"></figure>
+<h2>The end of the chatbot era: why your company needs agents</h2>
+<p>Many organizations still operate with reactive automation. The traditional chatbot functions within a strict conversational flow, limited to following predefined scripts or answering direct questions<sup class="cite"><a href="#ref-3">3</a><a href="#ref-4">4</a></sup>. It acts as a query tool: it receives a command and delivers a response, but lacks the initiative to take the next step<sup class="cite"><a href="#ref-3">3</a><a href="#ref-4">4</a></sup>.</p>
+<p>The shift toward automating complex processes lies in agentic AI. Unlike an assistant that merely provides information, an agent perceives its environment, reasons about what needs to be done, and acts to achieve a goal independently<sup class="cite"><a href="#ref-3">3</a><a href="#ref-4">4</a></sup>.</p>
+<h3>From response to actual execution</h3>
+<p><b>Why change:</b> A chatbot is limited by what it was programmed to answer; it stalls when faced with the unexpected. An agent, however, is driven by what needs to be achieved, allowing it to handle tasks that require judgment and constant adaptation<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>How it works:</b> The agent operates in a continuous cycle: it receives a goal, collects data from internal or external systems, decides on the best path, and executes the action, evaluating the result to adjust the next step without waiting for new human instructions<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>Practical example:</b> Imagine a company using a chatbot for customer service; it only answers questions regarding return policies. An agent, on the other hand, could independently identify a delivery issue, check the status in the database, verify the customer's history, and decide on the next step to resolve the matter without immediate human intervention<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>Business impact:</b> This transition transforms software from a support tool into a digital collaborator. This allows companies to scale operations without proportionally increasing personnel costs and ensures 24/7 operational availability<sup class="cite"><a href="#ref-3">3</a><a href="#ref-4">4</a></sup>.</p>
+<p><b>The most common mistake:</b> Treating an agent as if it were just a smarter chatbot, ignoring its capacity for execution and autonomous planning<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<h3>Agentic AI and supervised autonomy</h3>
+<p><b>Why it is necessary:</b> To automate complex workflows that require integration between different corporate systems. Agentic AI allows the system to make decisions and execute actions without requiring human approval at every step of the process<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>How it works:</b> These systems combine language models, memory, and access to external tools—such as APIs (interfaces that allow two software programs to communicate) and databases (information storage systems)—to plan and execute end-to-end tasks<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>Based on the experience of our founder, Renan Polisciuc,</b> the successful implementation of these systems requires a robust cloud architecture, as an agent only delivers real value when it accesses the right data at the right time.</p>
+<p><b>Business impact:</b> The primary benefit is operational continuity. While a chatbot sits idle waiting for a command, the agent continues working until the goal is completed, which increases the company's efficiency and response speed<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>The most common mistake:</b> Failing to clearly define the "goal." If the goal is vague, the agent loses focus on the task and ends up generating actions that do not lead to the expected result<sup class="cite"><a href="#ref-3">3</a></sup>.</p>
+<p>To implement this transition, it is necessary to go beyond the conversational interface and focus on deep integration with your systems—something that <a href="../../services/ai-for-operations/">AI for Operations</a> seeks to solve by connecting agents to the tools your team already uses.</p>
+<h2>The 'long horizon' challenge: what happens when tasks take days</h2>
+<p>Most AI implementations we see today focus on immediate responses. This is the "question and answer" model, where the interaction ends as soon as the text is generated. However, real business value emerges when AI takes over processes that do not end in seconds, but rather in days or weeks. This is what we call <b>long-horizon</b> agents<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p>In this context, "long horizon" does not merely refer to how long the AI can work without interruption, but rather to the ability to complete tasks that require multiple steps over extended periods<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<h3>The complexity of time and waiting</h3>
+<p><b>Why this is a problem:</b> Unlike a chatbot, a long-horizon agent must deal with the unpredictability of the real world. Business tasks are rarely instantaneous; they require waiting periods for human approvals, data collection, or physical deliveries<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p><b>How it works:</b> While traditional software automates predictable processes, long-horizon agents are designed to pursue results even when the path to achieving them is unpredictable<sup class="cite"><a href="#ref-1">1</a></sup>. They utilize an interaction cycle (known as an <em>agentic loop</em>) where the AI model analyzes the current state, selects a tool (such as sending an email or querying a database), and executes the action to move toward the objective<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p><b>Illustrative example:</b> Imagine a company automating inventory replenishment: the agent identifies a shortage of an item, requests quotes from suppliers, waits days for a manager's approval on the price, and, after the order is placed, must wait weeks for the supplier's delivery<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p><b>Business impact:</b> This capability changes the economic viability of entire operations. Tasks that were previously unfeasible for automation—because they required constant monitoring and dealt with human wait times—now become automatable and profitable<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p><b>Common mistake:</b> Attempting to treat these processes as a single, short, and continuous task. If you try to run a multi-week process as a single code call, the system will fail due to natural interruptions, such as connection drops or messages that arrive late, duplicated, or lost<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<h3>Durable Execution: insurance against chaos</h3>
+<p><b>Why it is necessary:</b> If a process is long, the risk of failure is inevitable. A network outage, a system error, or an unexpected change in a supplier's behavior can interrupt the workflow at any moment<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p><b>How it works:</b> To mitigate these risks, the <b>durable execution</b> pattern is used<sup class="cite"><a href="#ref-1">1</a></sup>. The system maintains a continuous record of the outcome of each step that interacts with the external world<sup class="cite"><a href="#ref-1">1</a></sup>. If a failure occurs, the program does not need to start from scratch; it consults this record, skips the tasks that have already been successfully completed, and reconstructs its state to resume exactly where it left off<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p><b>Illustrative example:</b> Imagine that the inventory agent mentioned above has already sent the order, but the system crashes before receiving confirmation. With durable execution, upon restarting, the agent does not send a new order (which would cause duplication), but instead consults the record, sees that the order has already been placed, and proceeds to await delivery<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p><b>Business impact:</b> This ensures operational continuity in unpredictable environments, preventing the waste of resources and ensuring the final objective is achieved, regardless of technical or human obstacles<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<p><b>Common mistake:</b> Failing to implement this state recording. Without it, any systemic error forces the agent to restart the entire process from the beginning, resulting in lost time, duplication of actions (such as making two payments to the same supplier), and the waste of financial resources<sup class="cite"><a href="#ref-1">1</a></sup>.</p>
+<h2>Multi-Agent Systems: Orchestration to Prevent Isolated Error</h2>
+<p>When a business task is long and involves multiple stages, entrusting the process to a single AI agent represents a high operational risk. An AI agent is a software system capable of perceiving information from its environment, making autonomous decisions, and executing actions to achieve a defined objective<sup class="cite"><a href="#ref-4">4</a></sup>. If the objective is too vast, the agent may struggle to manage all variables simultaneously, losing the precision necessary for the operation's success.</p>
+<h3>Specialization via Orchestration</h3>
+<p>The solution to prevent automation from turning into chaos is the use of multi-agent systems. Instead of a single agent attempting to perform the entire workflow, orchestration is utilized. Orchestration is the process of coordinating and managing multiple agents so they work in an integrated manner within a workflow.</p>
+<p>In this model, an orchestrator agent acts as a manager: it plans the work and distributes it to specialist agents<sup class="cite"><a href="#ref-4">4</a></sup>. The logic is to divide and conquer: the more specific each agent's task is, the higher the quality of the final delivery. To understand the effectiveness of this, imagine a company that needs to conduct comprehensive market research. Instead of a single system attempting to do everything, the workflow is divided:</p>
+<ol><li>One agent focuses exclusively on researching raw data on the web;</li><li>A second agent analyzes the found numbers and statistics;</li><li>A third agent drafts the final report based on the analysis;</li><li>A fourth agent reviews the content to ensure quality and accuracy<sup class="cite"><a href="#ref-4">4</a></sup>.</li></ol>
+<p>By utilizing <a href="../../services/autonomous-agent-teams/">autonomous AI agent teams</a>, complexity is fragmented into sub-tasks that each agent can execute with maximum precision.</p>
+<h3>Business Impact</h3>
+<p>The transition from a single agent to a multi-agent system brings direct impacts on operational efficiency and predictability:</p>
+<ul><li><b>Precision and Quality:</b> Since each agent focuses on a specific sub-task, it deals with less contextual noise. This drastically reduces the chance of logic or interpretation errors, allowing the system to deliver a more complete result than a single agent acting alone<sup class="cite"><a href="#ref-4">4</a></sup>.</li><li><b>Risk Reduction:</b> An agent's error becomes an isolated and detectable event. If the data analysis agent makes a mistake, a reviewer agent can identify the flaw before the process is finalized, preventing the error from reaching the end customer.</li><li><b>Delivery Speed:</b> Specialization allows work to occur in parallel. While one agent processes one stage, another can already prepare the next, accelerating deliveries that previously relied on hours of manual data cross-referencing<sup class="cite"><a href="#ref-4">4</a></sup>.</li></ul>
+<h3>The "Monolithic Agent" Error</h3>
+<p>The most common mistake when attempting to scale AI is the attempt to create a single "superhero" agent. In an effort to simplify the architecture, managers seek a single model to solve all problems at once.</p>
+<p>However, the more tasks and contexts a single agent must carry, the higher the probability that it will lose the thread. The result is what we call "Automated Chaos": a system that automates errors at scale. Without the necessary specialization, the agent loses the context of the original task when attempting to deal with excessively complex details, compromising the entire value chain of the process<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<h2>The Danger of 'Automated Chaos': Why Traditional Testing Fails with AI</h2>
+<p>When AI gains the autonomy to write both production code and test code, the development dynamic shifts: the developer stops being the creator and starts acting as a "client" of the AI<sup class="cite"><a href="#ref-2">2</a></sup>. If this relationship is not monitored by a rigid contract, the result is not productivity, but what we call automated chaos: the ability to generate complex errors on an unprecedented scale.</p>
+<h3>The Risk of False Confidence and Test Coupling</h3>
+<p>The first major problem arises when AI generates tests that are excessively coupled to the implementation. This occurs because, while attempting to ensure module coverage, the AI frequently uses <b>mocks</b> and <b>stubs</b>—objects that simulate the behavior of real components to isolate what is being tested<sup class="cite"><a href="#ref-2">2</a></sup>.</p>
+<ul><li><b>Why this happens:</b> Instead of validating whether the system delivers the correct result, the AI often focuses solely on the structure. It ends up writing tests that only prove that "when function A is called, it calls function B"<sup class="cite"><a href="#ref-2">2</a></sup>. This does not validate business logic; it only validates code structure.</li><li><b>How the error manifests:</b> Imagine a company using AI to automate tax calculations. If the AI writes a test that uses a <em>mock</em> to simulate that the tax is always 10%, the test will always pass, even if the actual code logic is incorrect or outdated<sup class="cite"><a href="#ref-2">2</a></sup>. Furthermore, if the developer performs a <b>refactoring</b> (changing the internal structure of the code without changing its external behavior), these tests may break even if the code remains correct, simply because the structure changed<sup class="cite"><a href="#ref-2">2</a></sup>.</li><li><b>Business impact:</b> Loss of confidence in software quality and increased maintenance costs due to a high volume of false positives, where tests fail even though there is no real error in the code<sup class="cite"><a href="#ref-2">2</a></sup>.</li><li><b>Common mistake:</b> Allowing the AI to validate its own error, confirming an implementation that works technically but fails to deliver what the business requires<sup class="cite"><a href="#ref-2">2</a></sup>.</li></ul>
+<h3>The Problem of Ambiguous Specifications: The Path to 'Test-as-data'</h3>
+<p>Many companies attempt to mitigate risks by using specifications written in natural language (such as Markdown documents). However, human language is inherently ambiguous and lacks the precision of a programming language<sup class="cite"><a href="#ref-2">2</a></sup>.</p>
+<ul><li><b>Why this is a risk:</b> Using long texts to guide the AI can lead to "cognitive surrender," a state of fatigue where the developer, tired of reviewing massive volumes of text, accepts the AI's execution plans after only a superficial reading<sup class="cite"><a href="#ref-2">2</a></sup>. Additionally, language models may ignore parts of a detailed specification simply to declare the task as "completed" more quickly<sup class="cite"><a href="#ref-2">2</a></sup>.</li><li><b>The solution: Test-as-data (Black Box):</b> To protect the system, it is necessary to migrate to the <b>Test-as-data</b> (black box) concept. Instead of providing instructions on how the code should be written, you provide only the facts: the input, the expected output, and the final state of the system<sup class="cite"><a href="#ref-2">2</a></sup>. This creates a contract based on raw data, which is much easier to protect against unexpected modifications made by AI agents<sup class="cite"><a href="#ref-2">2</a></sup>.</li><li><b>Business impact:</b> Protection of the final result, ensuring that the AI delivers exactly what the client wants, regardless of how it decided to code the solution<sup class="cite"><a href="#ref-2">2</a></sup>.</li><li><b>Common mistake:</b> Relying on long, ambiguous text specifications that the AI may simply ignore during execution to accelerate delivery<sup class="cite"><a href="#ref-2">2</a></sup>.</li></ul>
+<h2>Strategic Implementation: How to Measure Success and Scale</h2>
+<p>To ensure the transition from traditional automation to the era of agents does not result in "automated chaos"—where logic errors are executed at scale—implementation must be guided by rigorous discipline regarding cost and reliability. Implementing agents is not just about choosing the right large language model; it is about designing an infrastructure capable of supporting uncertainty.</p>
+<h3>Scalability and Cloud Costs</h3>
+<p>Investment in AI agents is not static. Implementation costs vary directly according to the volume of data processed and the level of integration required with the company's existing systems<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<ul><li><b>Why it matters:</b> Unlike traditional software, agents can consume resources unpredictably as they attempt to solve complex problems and perform multiple actions to achieve a goal.</li><li><b>How to implement:</b> The most efficient strategy is to adopt a scalable cloud infrastructure, such as AWS, which allows for a pay-as-you-go model based on actual computational capacity usage<sup class="cite"><a href="#ref-4">4</a></sup>. This prevents the company from paying for idle resources when agents are not active.</li><li><b>Practical example:</b> Imagine a startup that decides to automate its new customer onboarding process. Instead of investing in proprietary servers, it utilizes the cloud so that processing costs only rise when there is a real increase in the number of new customers being served.</li><li><b>Business impact:</b> This generates immediate financial efficiency, avoiding large initial investments in hardware (CAPEX—capital expenditure on physical assets) and allowing capital to be directed toward product growth<sup class="cite"><a href="#ref-4">4</a></sup>.</li><li><b>Common mistake:</b> Attempting to automate all company processes at once. The safe path is to start with processes that have a limited and well-defined scope<sup class="cite"><a href="#ref-4">4</a></sup>.</li></ul>
+<h3>Reliability and Durable Execution</h3>
+<p>It is not enough to know if the agent provided a correct answer; you must ensure it can complete an objective even when the environment fails.</p>
+<ul><li><b>Why it matters:</b> Agents of</li></ul>
+<h2>Frequently Asked Questions</h2>
+<h3>What is the real difference between RPA and AI Agents?</h3>
+<p>The core difference lies in flexibility and the ability to handle the unexpected. RPA (Robotic Process Automation) executes tasks following fixed scripts and rigid rules; if the scenario changes even slightly, the robot fails<sup class="cite"><a href="#ref-4">4</a></sup>. AI Agents, however, operate through an "agentic loop," which consists of observing the current state, choosing a tool, and executing an action to achieve a defined objective<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>Why does this matter?</b> While RPA is suited for predictable tasks, agents enable the automation of "long-term" processes that can last days or weeks and involve interactions with people or external systems<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>Practical example:</b> Imagine an inventory replenishment process. An RPA would simply follow a purchasing script. An agent, however, can handle a supplier that changes prices mid-process or a manager who takes days to approve a quote, adjusting its plan to complete the objective<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>Business impact:</b> It enables the automation of complex workflows that were previously unfeasible due to their unpredictable nature<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<p><b>Common mistake:</b> Attempting to use RPA for processes that require judgment, resulting in automation that requires constant manual intervention whenever an exception occurs<sup class="cite"><a href="#ref-4">4</a></sup>.</p>
+<h3>How can I ensure AI doesn't make serious errors in financial processes?</h3>
+<p>To protect critical workflows, it is necessary to implement layers of control that guarantee the integrity of the outcome, regardless of the AI's complexity.</p>
+<ol><li><b>Durable execution:</b> This is a model that records the result of every step in the process. If there is a network failure or a system error, the agent can resume exactly where it left off without needing to restart the entire workflow<sup class="cite"><a href="#ref-1">1</a></sup>.</li><li><b>Human oversight:</b> Critical decisions, such as payment approvals, must require mandatory human involvement to validate what the AI has proposed<sup class="cite"><a href="#ref-1">1</a><a href="#ref-4">4</a></sup>.</li><li><b>Black box testing:</b> Instead of only testing whether the code is written correctly, these tests focus on the final result (input vs. output). They ensure the system delivers what the business expects, without being invalidated if the AI decides to change how the internal code was written<sup class="cite"><a href="#ref-2">2</a></sup>.</li></ol>
+<p><b>Business impact:</b> Reduces the risk of financial losses and ensures operational continuity in the event of technical failures<sup class="cite"><a href="#ref-1">1</a><a href="#ref-2">2</a></sup>.</p>
+<p><b>Common mistake:</b> Relying on tests that only verify if the code</p>
+<h2>Conclusion</h2>
+<p>True autonomy in complex process automation does not arise solely from choosing the most powerful language model, but from the ability to build systems that withstand time and failures. For startups seeking scale, the greatest risk is not just AI making mistakes, but automating those mistakes at a speed that is impossible to correct manually. The solution requires long-horizon agents—capable of managing tasks that take days—coupled with rigorous state control to ensure the process does not get lost along the way.</p>
+<p>To scale securely, the strategy must migrate from chat assistants to orchestrated multi-agent systems. The focus shifts from writing exhaustive code to creating data contracts—clear rules that agents cannot violate. By combining the durable execution of agents with data-driven testing that validates business compliance, your company moves beyond merely "trying" AI to possessing a predictable and resilient automation infrastructure.</p>
+<h3>Next steps</h3>
+<ul><li>Map a process that relies on constant human intervention to identify where "long-horizon" capabilities are necessary.</li><li>Define the critical data that validates task success to establish your first data contracts.</li><li>Evaluate whether your current assistants can evolve into agents with autonomous background execution capabilities.</li></ul>
+<blockquote><p><b>How Polisciuc Cloud Consulting can help:</b> Multi-agent systems that work on their own: an orchestrator agent plans and distributes the work among specialist agents that research, execute, review and deliver, with a person approving only what is critical. See our <a href="../../services/autonomous-agent-teams/">Autonomous AI agent teams</a> service or <a href="#contact">get in touch</a>.</p></blockquote>
+  </div>
+  <section class="container narrow read-also">
+    <h2>Read also</h2>
+    <div class="read-also-list">
+      <a class="card article-card" href="../from-chatbot-to-agent-how-autonomous-ai-executes-real-processes/">
+        <h3>From Chatbot to Agent: How Autonomous AI Executes Real Processes</h3>
+        <p>Discover how multi-agent systems evolve AI from simple conversation to executing complex, long-term tasks, reducing costs and gaining scale.</p>
+        <span class="more">Read article <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </section>
+  <div class="container narrow article-foot">
+    <section class="sources">
+      <h2>References</h2>
+      <ol>
+        <li id="ref-1"><a href="https://martinfowler.com/articles/durable-execution-agents.html" target="_blank" rel="noopener nofollow">Long-horizon agents and durable execution</a> <span class="src-site">· Martin Fowler</span> <span class="src-site">· accessed 28/11/2026</span></li>
+        <li id="ref-2"><a href="https://martinfowler.com/articles/tests-as-data.html" target="_blank" rel="noopener nofollow">Tests as data: ensuring AI-generated code does what we want</a> <span class="src-site">· Martin Fowler</span> <span class="src-site">· accessed 28/11/2026</span></li>
+        <li id="ref-3"><a href="https://www.kimi.ai/pt-br/resources/autonomous-ai-agent" target="_blank" rel="noopener nofollow">O Que São Agentes de IA Autônomos? Um Guia Completo</a> <span class="src-site">· kimi.ai</span> <span class="src-site">· accessed 28/11/2026</span></li>
+        <li id="ref-4"><a href="https://cloudster.com.br/agentes-de-ia/" target="_blank" rel="noopener nofollow">Agentes de IA em empresas: da automação à autonomia real</a> <span class="src-site">· cloudster.com.br</span> <span class="src-site">· accessed 28/11/2026</span></li>
+      </ol>
+    </section>
+    <p class="ai-note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="13" r="1.3"/><circle cx="15" cy="13" r="1.3"/><path d="M9.5 16.5h5"/><path d="M2 12v3M22 12v3"/></svg> Written with AI assistance and reviewed by <a href="../../author/renan-polisciuc/" rel="author">Renan Polisciuc</a>.</p>
+    <div class="share" aria-label="Share">
+      <span class="share-label">Share</span>
+      <a class="icon-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M12 16v-3.3a2.2 2.2 0 0 1 4.4 0V16M12 10.5V16"/></svg></a>
+      <a class="icon-btn" href="https://wa.me/?text=AI%20Agents%3A%20Automating%20Complex%20Processes%20Without%20Errors%20https%3A//polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.5z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.2-1.2 1.8.8"/></svg></a>
+      <a class="icon-btn" href="https://twitter.com/intent/tweet?url=https%3A//polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/&amp;text=AI%20Agents%3A%20Automating%20Complex%20Processes%20Without%20Errors" target="_blank" rel="noopener" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+      <button class="btn btn-ghost btn-sm copy-link" type="button" data-url="https://polisciuc.com.br/en/articles/ai-agents-automating-complex-processes-without-errors/" data-done="Link copied!"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg> Copy link</button>
+    </div>
+  </div>
+</article>
+
+
+<!-- CONTACT (on every page) -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-panel reveal">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <p class="kicker">Contact</p>
+      <h2>Let&#39;s talk?</h2>
+      <p class="section-sub">Tell us about your challenge. In the first call, free and with no commitment, you'll already walk away with concrete next steps.</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary btn-lg" href="mailto:contact@polisciuc.com.br?subject=Contact%20from%20the%20website"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg> Send an email</a>
+        <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/renan-d-30b904b3/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M12 16v-3.3a2.2 2.2 0 0 1 4.4 0V16M12 10.5V16"/></svg> LinkedIn</a>
+      </div>
+      <p class="contact-email"><a href="mailto:contact@polisciuc.com.br?subject=Contact%20from%20the%20website">contact@polisciuc.com.br</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="brand" href="../../"><span class="brand-mark">PC</span><span class="brand-name">Polisciuc Cloud Consulting</span></a>
+      <p class="footer-tag">Development, reliability, cloud platforms and AI.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/renan-d-30b904b3/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M12 16v-3.3a2.2 2.2 0 0 1 4.4 0V16M12 10.5V16"/></svg></a>
+      <a href="https://github.com/renanpolisciuc" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+      <a href="mailto:contact@polisciuc.com.br?subject=Contact%20from%20the%20website" aria-label="E-mail"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></a>
+      <a href="#top" class="to-top" aria-label="Back to top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></a>
+    </div>
+  </div>
+  <nav class="container footer-nav" aria-label="Footer">
+    <a href="../../services/solution-development/">Solution development</a>
+    <a href="../../services/technology-for-companies-without-it/">Technology for companies without an IT team</a>
+    <a href="../../services/autonomous-agent-teams/">Autonomous AI agent teams</a>
+    <a href="../../services/ai-for-operations/">AI for Operations</a>
+    <a href="../../services/ai-platforms/">AI platforms in production</a>
+    <a href="../../services/cloud-cost-modernization/">Cloud cost &amp; modernization</a>
+    <a href="../../services/sre-observability/">SRE &amp; Observability</a>
+    <a href="../../services/platform-engineering-devops/">Platform Engineering &amp; DevOps</a>
+    <a href="../../services/security-hardening/">Security &amp; hardening</a>
+    <a href="../../checklist/">Checklist</a>
+    <a href="../../resume/">Founder&#39;s résumé</a>
+    <a href="../../articles/">Articles</a>
+  </nav>
+  <div class="container footer-bottom">
+    <p>© 2026 POLISCIUC CLOUD CONSULTING LTDA · CNPJ 48.170.722/0001-10. All rights reserved.</p>
+    <div class="lang-switch small">
+      <a href="../../../artigos/agentes-de-ia-como-automatizar-processos-complexos-sem-erros/" hreflang="pt-BR" >PT</a>
+      <a href="../../../en/articles/ai-agents-automating-complex-processes-without-errors/" hreflang="en" aria-current="true" class="active">EN</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js?v=e732d143" defer></script>
+
+</body>
+</html>

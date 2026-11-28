@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checklist: sua plataforma está pronta para IA em produção? · Polisciuc Cloud Consulting</title>
+<meta name="description" content="20 perguntas, 3 minutos: avalie confiabilidade, observabilidade, custo, segurança e IA em operações da sua plataforma Kubernetes e cloud.">
+<meta name="author" content="Polisciuc Cloud Consulting">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#070b10">
+<link rel="canonical" href="https://polisciuc.com.br/checklist/">
+<link rel="alternate" hreflang="pt-BR" href="https://polisciuc.com.br/checklist/">
+<link rel="alternate" hreflang="en" href="https://polisciuc.com.br/en/checklist/">
+<link rel="alternate" hreflang="x-default" href="https://polisciuc.com.br/checklist/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Polisciuc Cloud Consulting">
+<meta property="og:title" content="Checklist: sua plataforma está pronta para IA em produção? · Polisciuc Cloud Consulting">
+<meta property="og:description" content="20 perguntas, 3 minutos: avalie confiabilidade, observabilidade, custo, segurança e IA em operações da sua plataforma Kubernetes e cloud.">
+<meta property="og:url" content="https://polisciuc.com.br/checklist/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://polisciuc.com.br/assets/og-pt.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Notas práticas de produção · Polisciuc Cloud Consulting" href="../artigos/feed.xml">
+<link rel="preload" href="../assets/fonts/FiraSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/FiraSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=e732d143">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+    var q = location.search;
+    if (/[?&]noanim\b/.test(q)) document.documentElement.classList.add("noanim");
+    var m = q.match(/[?&]theme=(dark|light)/);
+    if (m) document.documentElement.setAttribute("data-theme", m[1]);
+    var sh = q.match(/[?&]shot=([\w-]+)/);
+    if (sh) document.documentElement.setAttribute("data-shot", sh[1]);
+  })();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"url": "https://polisciuc.com.br/checklist/", "@type": "WebPage", "name": "Sua plataforma está pronta para IA em produção?", "description": "20 perguntas, 3 minutos: avalie confiabilidade, observabilidade, custo, segurança e IA em operações da sua plataforma Kubernetes e cloud."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://polisciuc.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Checklist", "item": "https://polisciuc.com.br/checklist/"}]}]}</script>
+</head>
+<body class="page-checklist">
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="../" aria-label="Polisciuc Cloud Consulting">
+      <span class="brand-mark">PC</span>
+      <span class="brand-name">Polisciuc Cloud Consulting</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="../#services">Serviços</a>
+      <a href="../#cases">Resultados</a>
+      <a href="../#process">Como trabalhamos</a>
+      <a href="../artigos/">Artigos</a>
+      <a href="../checklist/" class="current">Checklist</a>
+      <a href="../#about">Sobre</a>
+      <a class="nav-cta-mobile btn btn-primary" href="#contact">Vamos conversar</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <a href="../checklist/" hreflang="pt-BR" aria-current="true" class="active">PT</a>
+        <a href="../en/checklist/" hreflang="en" >EN</a>
+      </div>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+        <svg class="icon i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm nav-cta" href="#contact">Vamos conversar</a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <svg class="icon i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="hero-bg" aria-hidden="true"><div class="grid"></div><div class="glow g1"></div></div>
+  <div class="container page-hero-inner narrow">
+    <p class="kicker reveal">Checklist gratuito</p>
+    <h1 class="reveal">Sua plataforma está pronta para IA em produção?</h1>
+    <p class="lead reveal">20 perguntas, 3 minutos. Marque o que já é verdade hoje e veja onde estão os maiores riscos.</p>
+    <p class="privacy reveal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg> Nada é enviado: o resultado é calculado só no seu navegador.</p>
+  </div>
+</section>
+
+<section class="section checklist-section">
+  <div class="container ck-layout">
+    <form class="ck-form" id="ck-form" onsubmit="return false">
+      <fieldset class="ck-cat reveal">
+        <legend><span class="ck-num">01</span> Confiabilidade</legend>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="0-0" data-cat="Confiabilidade" data-text="Os serviços críticos têm SLOs definidos e acompanhados.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Os serviços críticos têm SLOs definidos e acompanhados.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="0-1" data-cat="Confiabilidade" data-text="Upgrades de cluster acontecem sem downtime.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Upgrades de cluster acontecem sem downtime.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="0-2" data-cat="Confiabilidade" data-text="Existe um processo claro de incidentes e de on-call.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Existe um processo claro de incidentes e de on-call.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="0-3" data-cat="Confiabilidade" data-text="Requests, limits e autoscaling estão configurados nos serviços.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Requests, limits e autoscaling estão configurados nos serviços.</span>
+        </label>
+      </fieldset>
+      <fieldset class="ck-cat reveal">
+        <legend><span class="ck-num">02</span> Observabilidade</legend>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="1-0" data-cat="Observabilidade" data-text="Métricas, logs e traces estão disponíveis para os serviços críticos.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Métricas, logs e traces estão disponíveis para os serviços críticos.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="1-1" data-cat="Observabilidade" data-text="Os alertas são acionáveis: quem é acordado sabe o que fazer.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Os alertas são acionáveis: quem é acordado sabe o que fazer.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="1-2" data-cat="Observabilidade" data-text="Dashboards e alertas são padronizados entre os times.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Dashboards e alertas são padronizados entre os times.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="1-3" data-cat="Observabilidade" data-text="Vocês conseguem encontrar um gargalo de performance em minutos.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Vocês conseguem encontrar um gargalo de performance em minutos.</span>
+        </label>
+      </fieldset>
+      <fieldset class="ck-cat reveal">
+        <legend><span class="ck-num">03</span> Custo</legend>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="2-0" data-cat="Custo" data-text="Vocês sabem quanto custa cada serviço ou cada time.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Vocês sabem quanto custa cada serviço ou cada time.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="2-1" data-cat="Custo" data-text="Ambientes ociosos são desligados ou dimensionados corretamente.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Ambientes ociosos são desligados ou dimensionados corretamente.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="2-2" data-cat="Custo" data-text="Toda a infraestrutura está em código (Terraform, Crossplane).">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Toda a infraestrutura está em código (Terraform, Crossplane).</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="2-3" data-cat="Custo" data-text="Deploys acontecem por GitOps ou por pipelines automatizados.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Deploys acontecem por GitOps ou por pipelines automatizados.</span>
+        </label>
+      </fieldset>
+      <fieldset class="ck-cat reveal">
+        <legend><span class="ck-num">04</span> Segurança</legend>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="3-0" data-cat="Segurança" data-text="Containers rodam como non-root, com imagens mínimas e escaneadas.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Containers rodam como non-root, com imagens mínimas e escaneadas.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="3-1" data-cat="Segurança" data-text="NetworkPolicies restringem o tráfego entre serviços.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">NetworkPolicies restringem o tráfego entre serviços.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="3-2" data-cat="Segurança" data-text="Segredos ficam fora do código, em um cofre ou serviço gerenciado.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Segredos ficam fora do código, em um cofre ou serviço gerenciado.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="3-3" data-cat="Segurança" data-text="IAM e RBAC seguem o menor privilégio.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">IAM e RBAC seguem o menor privilégio.</span>
+        </label>
+      </fieldset>
+      <fieldset class="ck-cat reveal">
+        <legend><span class="ck-num">05</span> IA em operações</legend>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="4-0" data-cat="IA em operações" data-text="Agentes de IA têm acesso controlado e auditável às ferramentas.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Agentes de IA têm acesso controlado e auditável às ferramentas.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="4-1" data-cat="IA em operações" data-text="Incidentes recorrentes já têm investigação automatizada.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Incidentes recorrentes já têm investigação automatizada.</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="4-2" data-cat="IA em operações" data-text="Vocês medem o impacto da automação (tempo de detecção e de resolução).">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">Vocês medem o impacto da automação (tempo de detecção e de resolução).</span>
+        </label>
+        <label class="ck-item">
+          <input type="checkbox" name="q" value="4-3" data-cat="IA em operações" data-text="O time evolui as automações sem depender de uma única pessoa.">
+          <span class="ck-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <span class="ck-text">O time evolui as automações sem depender de uma única pessoa.</span>
+        </label>
+      </fieldset>
+    </form>
+
+    <aside class="ck-result" aria-live="polite">
+      <div class="ck-card">
+        <p class="ck-label">Sua pontuação</p>
+        <p class="ck-score"><span id="ck-score">0</span><small>/20</small></p>
+        <div class="ck-bar"><span id="ck-bar"></span></div>
+        <p class="ck-band" id="ck-band"></p>
+        <p class="ck-band-text" id="ck-band-text"></p>
+        <div class="ck-cats" id="ck-cats"></div>
+        <a class="btn btn-primary ck-send" id="ck-send" href="mailto:contato@polisciuc.com.br?subject=Contato%20pelo%20site"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg> Enviar meu resultado por e-mail</a>
+        <button class="btn btn-ghost ck-reset" type="button" id="ck-reset">Recomeçar</button>
+      </div>
+      <p class="ck-cta-text"><b>Quer uma análise do seu resultado?</b> Envie a sua pontuação e respondemos com os três primeiros passos que daríamos na sua plataforma.</p>
+    </aside>
+  </div>
+</section>
+
+
+<!-- CONTACT (on every page) -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-panel reveal">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <p class="kicker">Contato</p>
+      <h2>Vamos conversar?</h2>
+      <p class="section-sub">Conte o seu desafio. Na primeira conversa, gratuita e sem compromisso, você já sai com caminhos concretos.</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary btn-lg" href="mailto:contato@polisciuc.com.br?subject=Contato%20pelo%20site"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg> Enviar e-mail</a>
+        <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/renan-d-30b904b3/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M12 16v-3.3a2.2 2.2 0 0 1 4.4 0V16M12 10.5V16"/></svg> LinkedIn</a>
+      </div>
+      <p class="contact-email"><a href="mailto:contato@polisciuc.com.br?subject=Contato%20pelo%20site">contato@polisciuc.com.br</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="brand" href="../"><span class="brand-mark">PC</span><span class="brand-name">Polisciuc Cloud Consulting</span></a>
+      <p class="footer-tag">Desenvolvimento, confiabilidade, plataformas cloud e IA.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/renan-d-30b904b3/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M12 16v-3.3a2.2 2.2 0 0 1 4.4 0V16M12 10.5V16"/></svg></a>
+      <a href="https://github.com/renanpolisciuc" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+      <a href="mailto:contato@polisciuc.com.br?subject=Contato%20pelo%20site" aria-label="E-mail"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></a>
+      <a href="#top" class="to-top" aria-label="Voltar ao topo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></a>
+    </div>
+  </div>
+  <nav class="container footer-nav" aria-label="Footer">
+    <a href="../servicos/desenvolvimento-de-solucoes/">Desenvolvimento de soluções</a>
+    <a href="../servicos/tecnologia-para-empresas-sem-ti/">Tecnologia para empresas sem time de TI</a>
+    <a href="../servicos/times-de-agentes-autonomos/">Times de agentes de IA autônomos</a>
+    <a href="../servicos/ia-para-operacoes/">IA para Operações</a>
+    <a href="../servicos/plataformas-de-ia/">Plataformas de IA em produção</a>
+    <a href="../servicos/custo-e-modernizacao-cloud/">Custo &amp; modernização de cloud</a>
+    <a href="../servicos/sre-e-observabilidade/">SRE &amp; Observabilidade</a>
+    <a href="../servicos/platform-engineering-devops/">Platform Engineering &amp; DevOps</a>
+    <a href="../servicos/seguranca-e-hardening/">Segurança &amp; hardening</a>
+    <a href="../checklist/">Checklist</a>
+    <a href="../curriculo/">Currículo do fundador</a>
+    <a href="../artigos/">Artigos</a>
+  </nav>
+  <div class="container footer-bottom">
+    <p>© 2026 POLISCIUC CLOUD CONSULTING LTDA · CNPJ 48.170.722/0001-10. Todos os direitos reservados.</p>
+    <div class="lang-switch small">
+      <a href="../checklist/" hreflang="pt-BR" aria-current="true" class="active">PT</a>
+      <a href="../en/checklist/" hreflang="en" >EN</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/main.js?v=e732d143" defer></script>
+
+<script id="ck-data" type="application/json">{"email": "contato@polisciuc.com.br", "email_subject": "Resultado do checklist", "email_intro": "Olá! Fiz o checklist no site da Polisciuc Cloud Consulting.", "score_label": "Sua pontuação", "gaps_label": "Pontos a melhorar", "none_gaps": "Nenhum ponto pendente. Excelente!", "bands": [{"min": 15, "title": "Pronta para escalar", "text": "A base está madura. O próximo passo costuma ser automatizar a operação com agentes de IA e MCP servers."}, {"min": 9, "title": "Em evolução", "text": "Boa parte do básico existe, mas há lacunas que custam caro em incidentes ou na fatura da cloud."}, {"min": 0, "title": "Base frágil", "text": "Há riscos importantes de confiabilidade, custo ou segurança. Um diagnóstico mostra por onde começar com o maior retorno."}]}</script>
+<script src="../assets/checklist.js?v=e732d143" defer></script>
+
+</body>
+</html>
